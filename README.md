@@ -14,3 +14,15 @@ Because Capri Desktop enforces a **1 MiB** size limit on `.cs` code mods, the sk
 2. The archive is extracted once to:
    ```text
    %LocalAppData%\Capri\mods\better-holo-call
+## Included Skins (36)
+
+| | | | | | |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Arasaka Skin | Aurora Borealis Skin | Blue Fire Skin | Business Suit Skin | Cat Ears Skin | Cherry Blossom Skin |
+| CRT Terminal Skin | Deep Sea Skin | Embers Skin | Fire Blaze Skin | Frutiger Aero Skin | Galaxy Hair Aurora Skin |
+| Galaxy Hair Ember Skin | Galaxy Hair Nebula Skin | Galaxy Skin | Hair Down Skin | Halo Skin | Kintsugi Porcelain Skin |
+| Kitchen Sponge Skin | Kyoto Rain Skin | Lava Lamp Skin | Maid Suit Skin | MaxTac Skin | Miku Skin |
+| Neon Sign Skin | Nova Angel Skin | Prism Overdrive Skin | Rei Plugsuit | Sakura Skin | Santa Hat Black Skin |
+| Santa Hat Skin | Stained Glass Skin | Talyah Skin | Vaporwave Skin | Witchfire Skin | Y2K Skin |
+
+Discord: cphantxm.exe
