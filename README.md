@@ -25,4 +25,4 @@ Because Capri Desktop enforces a **1 MiB** size limit on `.cs` code mods, the sk
 | Neon Sign Skin | Nova Angel Skin | Prism Overdrive Skin | Rei Plugsuit | Sakura Skin | Santa Hat Black Skin |
 | Santa Hat Skin | Stained Glass Skin | Talyah Skin | Vaporwave Skin | Witchfire Skin | Y2K Skin |
 
-Discord: *cphantxm.exe*
+Discord: ****cphantxm.exe****
