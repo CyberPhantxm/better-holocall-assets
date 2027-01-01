@@ -23,6 +23,6 @@ Because Capri Desktop enforces a **1 MiB** size limit on `.cs` code mods, the sk
 | Galaxy Hair Ember Skin | Galaxy Hair Nebula Skin | Galaxy Skin | Hair Down Skin | Halo Skin | Kintsugi Porcelain Skin |
 | Kitchen Sponge Skin | Kyoto Rain Skin | Lava Lamp Skin | Maid Suit Skin | MaxTac Skin | Miku Skin |
 | Neon Sign Skin | Nova Angel Skin | Prism Overdrive Skin | Rei Plugsuit | Sakura Skin | Santa Hat Black Skin |
-| Santa Hat Skin | Stained Glass Skin | Talyah Skin | Vaporwave Skin | Witchfire Skin | Y2K Skin |
+| Santa Hat Skin | Stained Glass Skin | Talia Skin | Vaporwave Skin | Witchfire Skin | Y2K Skin |
 
 Discord: `cphantxm.exe`
